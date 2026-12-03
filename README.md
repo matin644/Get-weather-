@@ -22,4 +22,4 @@ Follow these steps to get the app running on your own machine:
 ### 2. Clone the repository
 ```bash
 git clone https://github.com/matin644/Get-weather.git
-cd YOUR_REPO_NAME
+cd "Your Repo Name"
